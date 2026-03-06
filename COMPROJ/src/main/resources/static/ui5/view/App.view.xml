@@ -1,0 +1,24 @@
+<mvc:View
+controllerName="customer.controller.App"
+xmlns:mvc="sap.ui.core.mvc"
+xmlns="sap.m">
+
+<App>
+
+<pages>
+
+<Page title="Customer Management">
+
+<content>
+
+<mvc:XMLView viewName="customer.view.Main"/>
+
+</content>
+
+</Page>
+
+</pages>
+
+</App>
+
+</mvc:View>

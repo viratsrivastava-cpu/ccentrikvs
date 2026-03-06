@@ -1,0 +1,68 @@
+<mvc:View
+controllerName="customer.controller.Main"
+xmlns:mvc="sap.ui.core.mvc"
+xmlns="sap.m">
+
+<VBox width="600px">
+
+<Title text="Customer CRUD"/>
+
+<Input id="custId" placeholder="Customer ID" liveChange="onIdChange"/>
+
+<Input id="name" placeholder="Name"/>
+<Input id="city" placeholder="City"/>
+<Input id="state" placeholder="State"/>
+<Input id="phone" placeholder="Phone"/>
+<Input id="address" placeholder="Address"/>
+
+<HBox>
+
+<Button text="Save" press="onSave"/>
+<Button text="Update" press="onUpdate"/>
+<Button text="Delete" press="onDelete"/>
+<Button text="Load" press="onLoad"/>
+
+</HBox>
+
+<Table
+id="custTable"
+items="{/}">
+
+<columns>
+
+<Column><Text text="ID"/></Column>
+<Column><Text text="Name"/></Column>
+<Column><Text text="City"/></Column>
+<Column><Text text="State"/></Column>
+<Column><Text text="Phone"/></Column>
+<Column><Text text="Address"/></Column>
+<Column><Text text="Edit"/></Column>
+
+</columns>
+
+<items>
+
+<ColumnListItem>
+
+<cells>
+
+<Text text="{customerId}"/>
+<Text text="{name}"/>
+<Text text="{city}"/>
+<Text text="{state}"/>
+<Text text="{phone}"/>
+<Text text="{address}"/>
+
+<Button text="Edit" press="onEdit"/>
+
+</cells>
+
+</ColumnListItem>
+
+</items>
+
+</Table>
+
+</VBox>
+
+</mvc:View>
